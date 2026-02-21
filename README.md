@@ -1,9 +1,12 @@
-## GitSage
+## GitSage: Code Confusion? We've Git You Covered
 
-GitSage provides two core capabilities on top of GitHub repositories:
+GitSage provides three core capabilities on top of GitHub repositories:
 
 - **Repository Q&A**: Ask natural-language questions about any GitHub repo and get answers grounded purely in the indexed source and docs.
+
 - **Repository Documentation Generator**: Generate structured, human-readable documentation (overview, architecture, setup, features, API reference) from a repo.
+
+- **Repository Comparison Engine**: Compare multiple GitHub repositories through side-by-side metadata evaluation and LLM-based architectural analysis to identify strengths, trade-offs, and generate a final verdict with a structured feature comparison.
 
 The backend is built with **FastAPI**, **ChromaDB**, and **Groq LLaMA**, and the frontend is a **React + Vite** SPA.
 
@@ -31,7 +34,7 @@ From the project root:
 
 ```bash
 cd backend
-python3 -m venv .venv
+python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 
@@ -90,4 +93,3 @@ Main pages:
 - Configure FastAPI/uvicorn logging via environment variables or a logging config file if you need structured logs.
 - Ensure `GROQ_API_KEY` and `GITHUB_PAT` are provided through your secret manager (not hard‑coded).
 - Point `API_BASE` in `frontend/src/api/gitsage.ts` to your deployed backend URL.
-
